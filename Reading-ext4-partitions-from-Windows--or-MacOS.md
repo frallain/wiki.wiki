@@ -2,7 +2,7 @@
 https://www.howtogeek.com/112888/3-ways-to-access-your-linux-partitions-from-windows/
 https://superuser.com/questions/37512/how-to-read-ext4-partitions-on-windows
 
-RECOMMENDED :  DiskInternals Linux Reader    http://www.diskinternals.com/linux-reader/    freeware application from DiskInternals
+*RECOMMENDED :  DiskInternals Linux Reader*    http://www.diskinternals.com/linux-reader/    freeware application from DiskInternals
 
 Ext2Fsd    http://www.ext2fsd.com/
 
@@ -27,7 +27,7 @@ Partition Guru Free    http://www.eassos.com/partitionguru-free.php    shareware
 http://osxdaily.com/2014/03/20/mount-ext-linux-file-system-mac/
 https://apple.stackexchange.com/questions/210198/mount-ext4-on-el-capitan
 
-RECOMMENDED: OSXFuse    opensource    http://osxdaily.com/2014/03/20/mount-ext-linux-file-system-mac/
+*RECOMMENDED: OSXFuse*,  opensource    http://osxdaily.com/2014/03/20/mount-ext-linux-file-system-mac/
 
 Paragon extFS    https://www.paragon-software.com/ufsdhome/extfs-mac/
 from https://apple.stackexchange.com/questions/210198/mount-ext4-on-el-capitan
