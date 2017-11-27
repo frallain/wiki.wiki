@@ -3,6 +3,16 @@
 https://stackoverflow.com/questions/26326408/difference-between-s3cmd-boto-and-aws-cli
 https://serverfault.com/questions/737507/how-to-upload-a-large-file-using-aws-commandline-when-connection-may-be-unreliab
 
+```
+# wildcard ?
+aws s3 cp sta_cam139D_2017-11-02 s3://alex-chute-data/ --recursive --exclude "*" --include "*05h*"  --include "*06h*"  --include "*17h*" --include "*18h*"
+
+# metadata ?
+aws s3 cp --metadata profile_id=3748 tau_C0AE_2017_11_16_8_0.7z  s3://alex-admin/
+```
+
+
+## mc 
 https://github.com/minio/mc
 multipart, no metadata
 
