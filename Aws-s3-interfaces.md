@@ -1,0 +1,45 @@
+## AWS s3 cp
+
+https://stackoverflow.com/questions/26326408/difference-between-s3cmd-boto-and-aws-cli
+https://serverfault.com/questions/737507/how-to-upload-a-large-file-using-aws-commandline-when-connection-may-be-unreliab
+
+https://github.com/minio/mc
+multipart, no metadata
+
+## s3cmd 
+https://github.com/s3tools/s3cmd http://s3tools.org/usage
+multipart + metadata
+
+https://community.exoscale.ch/documentation/storage/metadata/
+https://blog.miguelangelnieto.net/posts/multipart_uploads_to_s3.html
+
+```
+sudo pip install s3cmd
+    http://s3tools.org/usage
+
+     Put file into bucket
+          s3cmd put FILE [FILE...] s3://BUCKET[/PREFIX]
+
+      --limit-rate=LIMITRATE
+                            Limit the upload or download speed to amount bytes per
+                            second.  Amount may be expressed in bytes, kilobytes
+                            with the k suffix, or megabytes with the m suffix
+    s3cmd put {} s3://alex-chute-data/   –add-header='Cache-Control: public, max-age=31536000'  --limit-rate=90k
+```
+
+    
+
+## s4cmd = s3cmd multithread
+
+https://github.com/bloomreach/s4cmd
+
+
+
+
+## s3-parallel-put
+
+s3-parallel-put speeds the uploading of many small keys to Amazon AWS S3 by executing multiple PUTs in parallel.
+
+https://github.com/mishudark/s3-parallel-put
+
+https://chris-lamb.co.uk/posts/uploading-large-number-files-to-amazon-s3
