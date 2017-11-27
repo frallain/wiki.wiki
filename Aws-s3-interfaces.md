@@ -34,7 +34,17 @@ sudo pip install s3cmd
                             Limit the upload or download speed to amount bytes per
                             second.  Amount may be expressed in bytes, kilobytes
                             with the k suffix, or megabytes with the m suffix
-    s3cmd put {} s3://alex-chute-data/   –add-header='Cache-Control: public, max-age=31536000'  --limit-rate=90k --add-header x-amz-meta-profile-id:3733 
+
+# wildcard? Yes
+s3cmd put file-* s3://logix.cz-test/
+
+# metadata? yes
+s3cmd put file s3://logix.cz-test/ --add-header x-amz-meta-profile-id:3733 
+
+# limit upload bandwidth? Yes    
+s3cmd put file-* s3://logix.cz-test/ --limit-rate=90k 
+
+s3cmd put {} s3://alex-chute-data/   –add-header='Cache-Control: public, max-age=31536000' 
 ```
 
     
