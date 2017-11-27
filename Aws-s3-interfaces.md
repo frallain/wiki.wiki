@@ -8,7 +8,7 @@ multipart, no metadata
 
 ## s3cmd 
 https://github.com/s3tools/s3cmd http://s3tools.org/usage
-multipart + metadata
+multipart natively, ability to set AWS s3 metadata : i.e. for a `profile-id` metadata field : `--add-header x-amz-meta-profile-id:3733 `
 
 https://community.exoscale.ch/documentation/storage/metadata/
 https://blog.miguelangelnieto.net/posts/multipart_uploads_to_s3.html
@@ -24,7 +24,7 @@ sudo pip install s3cmd
                             Limit the upload or download speed to amount bytes per
                             second.  Amount may be expressed in bytes, kilobytes
                             with the k suffix, or megabytes with the m suffix
-    s3cmd put {} s3://alex-chute-data/   –add-header='Cache-Control: public, max-age=31536000'  --limit-rate=90k
+    s3cmd put {} s3://alex-chute-data/   –add-header='Cache-Control: public, max-age=31536000'  --limit-rate=90k --add-header x-amz-meta-profile-id:3733 
 ```
 
     
