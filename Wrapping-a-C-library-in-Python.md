@@ -3,6 +3,9 @@ https://stackoverflow.com/questions/1942298/wrapping-a-c-library-in-python-c-cyt
 
 http://docs.python-guide.org/en/latest/scenarios/clibs/
 
+Micha Gorelick, Ian Ozsvald-High Performance Python_ Practical Performant Programming for Humans-O'Reilly Media (2014)
+
+
 ## writing C extension module
 https://docs.python.org/3.5/extending/extending.html
 
@@ -31,6 +34,10 @@ If you’re trying to use it with C++, be sure to evade name mangling via extern
 
 
 ## Cython (ex Pyrex)
+
+This is the most commonly used tool for compiling to C, covering both
+numpy and normal Python code (requires some knowledge of C)
+
 http://cython.org/
 http://cython.readthedocs.io/en/latest/src/tutorial/clibraries.html
 - C and C++
@@ -76,6 +83,11 @@ http://www.swig.org/
 https://pybind11.readthedocs.io/en/latest/
 - C++11 only
 
+• Shed Skin—An automatic Python-to-C converter for non- numpy code
+• Numba—A new compiler specialized for numpy code
+• Pythran—A new compiler for both numpy and non- numpy code
+• PyPy—A stable just-in-time compiler for non- numpy code that is a replacement for
+the normal Python executable
 
 ## Pypy
 
