@@ -5,15 +5,17 @@ https://pypi.python.org/pypi/hikvisionapi/0.1.7
 # 1. https://github.com/fbradyirl/hikvision
 https://pypi.python.org/pypi/hikvision/1.2
 
-        # This will use http by default (not https)
-        import hikvision.api
-        cam = hikvision.api.CreateDevice('192.168.2.5', username='admin', password='12345')
-        cam.get_version()
-        cam.get_about()
-        cam.enable_motion_detection()
-        cam.disable_motion_detection()
-        cam.is_motion_detection_enabled()
-        cam.put_motion_detection_xml()
+```python3
+# This will use http by default (not https)
+import hikvision.api
+cam = hikvision.api.CreateDevice('192.168.2.5', username='admin', password='12345')
+cam.get_version()
+cam.get_about()
+cam.enable_motion_detection()
+cam.disable_motion_detection()
+cam.is_motion_detection_enabled()
+cam.put_motion_detection_xml()
+```
 
 # 2. https://github.com/NERVEUML/hikvision.git
 
