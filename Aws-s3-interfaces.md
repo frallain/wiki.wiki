@@ -11,13 +11,20 @@ aws s3 cp sta_cam139D_2017-11-02 s3://alex-chute-data/ --recursive --exclude "*"
 aws s3 cp --metadata profile_id=3748 tau_C0AE_2017_11_16_8_0.7z  s3://alex-admin/
 ```
 
+-> No way to keep directory structure intact when copying a folder with subfolders (it results in a flat list of files...), either with `aws s3 cp` and `aws s3 sync`
+https://serverfault.com/questions/682708/copy-directory-structure-intact-to-aws-s3-bucket
 
 ## mc 
 https://github.com/minio/mc
 multipart, no metadata
 
 ## s3cmd 
-https://github.com/s3tools/s3cmd http://s3tools.org/usage
+https://github.com/s3tools/s3cmd 
+
+http://s3tools.org/usage
+
+http://s3tools.org/s3cmd-howto
+
 multipart natively, ability to set AWS s3 metadata : i.e. for a `profile-id` metadata field : `--add-header x-amz-meta-profile-id:3733 `
 
 https://community.exoscale.ch/documentation/storage/metadata/
