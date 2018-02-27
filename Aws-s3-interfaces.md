@@ -1,6 +1,7 @@
 ## AWS s3 cp
 
 https://stackoverflow.com/questions/26326408/difference-between-s3cmd-boto-and-aws-cli
+
 https://serverfault.com/questions/737507/how-to-upload-a-large-file-using-aws-commandline-when-connection-may-be-unreliab
 
 ```
@@ -63,6 +64,7 @@ s3cmd put {} s3://alex-chute-data/   –add-header='Cache-Control: public, max-a
 
 https://github.com/bloomreach/s4cmd
 
+- a python2/3 script in 1500 lines using boto3 : `pip install s4cmd`
 
 ## s3-parallel-put
 
@@ -72,7 +74,7 @@ https://github.com/mishudark/s3-parallel-put
 
 https://chris-lamb.co.uk/posts/uploading-large-number-files-to-amazon-s3
 
-- Python 2 only
+- a Python2 (only) script using boto
 
 ## s3-cli
 
