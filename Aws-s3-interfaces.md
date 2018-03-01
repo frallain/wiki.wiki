@@ -85,9 +85,9 @@ s3 =
 - https://community.exoscale.ch/documentation/storage/metadata/
 - https://blog.miguelangelnieto.net/posts/multipart_uploads_to_s3.html
 
-- delete files after upload? https://github.com/s3tools/s3cmd/issues/262 
-    - work with `s3cmd sync --delete-after`
-    - not with `s3cmd put`
+- delete files after upload? 
+    - not with `s3cmd put`, https://github.com/s3tools/s3cmd/issues/262 
+    - not with `s3cmd sync --delete-after`, cf. https://github.com/s3tools/s3cmd/issues/958
 
 ```
 sudo pip install s3cmd
