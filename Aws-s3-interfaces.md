@@ -26,13 +26,13 @@ https://github.com/aws/aws-cli/issues/2069
 
 
 
-# aws s3 mv 
+### aws s3 mv 
 - does remove the file after being uploaded (https://stackoverflow.com/questions/32854429/move-files-to-s3-then-remove-source-files-after-completion)
 - does keep directory structure 
 - does upload the contents of the directory that is synced, not the directory (but there is a  way around solution)
 - does not delete the empty folders at the end
 
-
+```
 aws s3 mv --recursive 2 s3://cainthus-dummy-test/
 move: 2/3697/37D7/2018-02-23/13/2018-02-23T13:21:03.077095+00:00.jpg to s3://cainthus-dummy-test/3697/37D7/2018-02-23/13/2018-02-23T13:21:03.077095+00:00.jpg
 move: 2/3697/37D7/2018-02-23/14/2018-02-23T14:06:08.921653+00:00.jpg to s3://cainthus-dummy-test/3697/37D7/2018-02-23/14/2018-02-23T14:06:08.921653+00:00.jpg
@@ -49,9 +49,9 @@ same result for `aws s3 mv --recursive ../data-collector/3 s3://cainthus-dummy-t
 # It is always the contents of the directory that is synced, not the directory so when source:path is a directory, it’s the contents of source:path that are copied, not the directory name and contents.
 # way around solution:
 aws s3 mv --recursive directory_to_upload s3://cainthus-dummy-test/directory_to_upload
+```
 
-
-# increased speed?
+### increased speed?
 
 from https://serverfault.com/questions/386910/which-is-the-fastest-way-to-copy-400g-of-files-from-an-ec2-elastic-block-store-v
 
