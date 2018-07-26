@@ -92,15 +92,6 @@ s3 =
 
 ```
 sudo pip install s3cmd
-    http://s3tools.org/usage
-
-     Put file into bucket
-          s3cmd put FILE [FILE...] s3://BUCKET[/PREFIX]
-
-      --limit-rate=LIMITRATE
-                            Limit the upload or download speed to amount bytes per
-                            second.  Amount may be expressed in bytes, kilobytes
-                            with the k suffix, or megabytes with the m suffix
 
 # wildcard? Yes
 s3cmd put file-* s3://logix.cz-test/
@@ -109,7 +100,13 @@ s3cmd put file-* s3://logix.cz-test/
 s3cmd put file s3://logix.cz-test/ --add-header x-amz-meta-profile-id:3733 
 
 # limit upload bandwidth? Yes    
-s3cmd put file-* s3://logix.cz-test/ --limit-rate=90k 
+s3cmd put file-* s3://logix.cz-test/ --limit-rate=90k
+ 
+      --limit-rate=LIMITRATE
+                            Limit the upload or download speed to amount bytes per
+                            second.  Amount may be expressed in bytes, kilobytes
+                            with the k suffix, or megabytes with the m suffix
+
 
 s3cmd put {} s3://alex-chute-data/   –add-header='Cache-Control: public, max-age=31536000' 
 
