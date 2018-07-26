@@ -252,6 +252,29 @@ The main rclone commands with most used first
     rclone cryptcheck - Checks the integrity of a crypted remote.
 ```
 
+```
+rclone sync makes the DESTINATION match the SOURCE and therefore deletes files on DESTINATION if not in SOURCE.
+https://forum.rclone.org/t/does-rclone-sync-only-delete-files-at-destination-and-never-source/785/3
+```
+
+```
+
+# wildcard? No 
+workaround : https://forum.rclone.org/t/how-to-use-wildcards/529
+
+# metadata? not totally
+https://forum.rclone.org/t/rclone-support-copying-object-source-metadata-and-acls/441 
+
+# limit upload bandwidth? Yes, can be scheduled + be set through an ENV VAR
+--bwlimit BwTimetable                 Bandwidth limit in kBytes/s, or use suffix b|k|M|G or a full timetable.
+--bwlimit 1M
+--bwlimit "10:00,512 16:00,64 23:00,off"
+
+export RCLONE_BWLIMIT=50k
+https://github.com/ncw/rclone/issues/1227
+https://github.com/ncw/rclone/blob/b2a4ea9304644c6ed2a7f541562ecb93b79153c9/docs/content/docs.md#config-file
+
+```
 
 ## mc 
 https://github.com/minio/mc
