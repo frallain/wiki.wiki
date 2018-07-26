@@ -31,6 +31,7 @@ https://github.com/aws/aws-cli/issues/2069
 - does keep directory structure 
 - does upload the contents of the directory that is synced, not the directory (but there is a  way around solution)
 - does not delete the empty folders at the end
+- cannot throttle bandwidth : https://serverfault.com/questions/741752/limiting-bandwidth-of-the-of-amazon-aws-s3-uploads
 
 ```
 aws s3 mv --recursive 2 s3://cainthus-dummy-test/
